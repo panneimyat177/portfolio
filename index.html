@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pan Nei Myat | Portfolio</title>
+  <meta name="description" content="Portfolio of Pan Nei Myat - Web Developer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-glass">
+      <div class="loader-ring"></div>
+      <span>Hello ✨</span>
+    </div>
+  </div>
+
+  <!-- Animated background -->
+  <div class="bg">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+    <span class="blob b4"></span>
+  </div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navbar -->
+  <header class="nav-wrap">
+    <nav class="nav glass">
+      <a href="#home" class="logo">Pan<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Journey</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text reveal-left">
+        <span class="chip glass"><i class="fa-solid fa-sparkles"></i> Available for work</span>
+        <h1>Hi, I'm <span class="grad">Pan Nei Myat</span></h1>
+        <h2 class="typing-line"><span id="typing"></span><span class="caret">|</span></h2>
+        <p>
+          I design and build beautiful, responsive websites with clean code and
+          thoughtful details. Let's turn ideas into delightful digital experiences.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contact" class="btn glass-btn">Hire Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/panneimyat177" target="_blank" rel="noopener" class="social glass" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social glass" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social glass" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="mailto:yourname@email.com" class="social glass" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-right">
+        <div class="avatar-card glass tilt">
+          <div class="avatar-ring"></div>
+          <!-- Save your photo as photo.jpg in the same folder -->
+          <img src="photo.jpg" alt="Pan Nei Myat" class="avatar" onerror="this.style.display='none';document.getElementById('avatarFallback').style.display='grid'" />
+          <div class="avatar-fallback" id="avatarFallback">PN</div>
+        </div>
+        <div class="float-card glass fc1"><i class="fa-brands fa-html5"></i> HTML</div>
+        <div class="float-card glass fc2"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+        <div class="float-card glass fc3"><i class="fa-brands fa-js"></i> JavaScript</div>
+        <div class="float-card glass fc4"><i class="fa-brands fa-github"></i> Git</div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="eyebrow">Get to know me</span>
+        <h2>About <span class="grad">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="glass card about-card reveal-left tilt">
+          <h3>Creative developer with an eye for design</h3>
+          <p>
+            I'm a passionate web developer who loves creating modern, user-friendly websites.
+            I enjoy combining clean code with beautiful design to build interfaces that feel
+            smooth, fast and memorable.
+          </p>
+          <p>
+            I'm always learning, always experimenting, and always looking for new
+            challenges where I can grow and contribute to a great team.
+          </p>
+          <a href="#contact" class="btn primary small">Let's Talk</a>
+        </div>
+        <div class="stats reveal-right">
+          <div class="glass card stat tilt"><h3><span class="count" data-target="10">0</span>+</h3><p>Projects Built</p></div>
+          <div class="glass card stat tilt"><h3><span class="count" data-target="2">0</span>+</h3><p>Years Learning</p></div>
+          <div class="glass card stat tilt"><h3><span class="count" data-target="15">0</span>+</h3><p>Repositories</p></div>
+          <div class="glass card stat tilt"><h3><span class="count" data-target="100">0</span>%</h3><p>Dedication</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="eyebrow">What I do</span>
+        <h2>My <span class="grad">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="glass card skill reveal tilt">
+          <div class="skill-top"><i class="fa-brands fa-html5"></i><h4>HTML5</h4><span>90%</span></div>
+          <div class="bar"><div class="fill" data-width="90"></div></div>
+        </div>
+        <div class="glass card skill reveal tilt">
+          <div class="skill-top"><i class="fa-brands fa-css3-alt"></i><h4>CSS3 / Animations</h4><span>85%</span></div>
+          <div class="bar"><div class="fill" data-width="85"></div></div>
+        </div>
+        <div class="glass card skill reveal tilt">
+          <div class="skill-top"><i class="fa-brands fa-js"></i><h4>JavaScript</h4><span>75%</span></div>
+          <div class="bar"><div class="fill" data-width="75"></div></div>
+        </div>
+        <div class="glass card skill reveal tilt">
+          <div class="skill-top"><i class="fa-brands fa-github"></i><h4>Git &amp; GitHub</h4><span>80%</span></div>
+          <div class="bar"><div class="fill" data-width="80"></div></div>
+        </div>
+        <div class="glass card skill reveal tilt">
+          <div class="skill-top"><i class="fa-solid fa-pen-ruler"></i><h4>UI / UX Design</h4><span>80%</span></div>
+          <div class="bar"><div class="fill" data-width="80"></div></div>
+        </div>
+        <div class="glass card skill reveal tilt">
+          <div class="skill-top"><i class="fa-solid fa-mobile-screen"></i><h4>Responsive Design</h4><span>90%</span></div>
+          <div class="bar"><div class="fill" data-width="90"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <span class="eyebrow">My work</span>
+        <h2>Featured <span class="grad">Projects</span></h2>
+        <p class="sub">Live from my GitHub — new repositories appear here automatically.</p>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Filled by script.js (falls back to sample cards) -->
+      </div>
+      <div class="center reveal">
+        <a href="https://github.com/panneimyat177?tab=repositories" target="_blank" rel="noopener" class="btn glass-btn">
+          <i class="fa-brands fa-github"></i> See all on GitHub
+        </a>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <span class="eyebrow">My path</span>
+        <h2>Education &amp; <span class="grad">Journey</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="t-item reveal-left">
+          <div class="dot"></div>
+          <div class="glass card tilt">
+            <span class="date">2025 – Present</span>
+            <h4>Junior Web Developer (Seeking)</h4>
+            <p>Building portfolio projects with HTML, CSS and JavaScript, and ready to join a team.</p>
+          </div>
+        </div>
+        <div class="t-item reveal-right">
+          <div class="dot"></div>
+          <div class="glass card tilt">
+            <span class="date">2024 – 2025</span>
+            <h4>Web Development Training</h4>
+            <p>Learned front-end fundamentals, responsive layouts, Git workflows and UI design.</p>
+          </div>
+        </div>
+        <div class="t-item reveal-left">
+          <div class="dot"></div>
+          <div class="glass card tilt">
+            <span class="date">Education</span>
+            <h4>Your University / Degree</h4>
+            <p>Add your school, major and graduation year here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="section-head reveal">
+        <span class="eyebrow">Say hello</span>
+        <h2>Contact <span class="grad">Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="glass card contact-info reveal-left">
+          <h3>Let's work together</h3>
+          <p>I'm open to full-time, part-time and freelance opportunities.</p>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i> yourname@email.com</li>
+            <li><i class="fa-solid fa-phone"></i> +95 9 000 000 000</li>
+            <li><i class="fa-solid fa-location-dot"></i> Your City, Country</li>
+            <li><i class="fa-brands fa-github"></i> <a href="https://github.com/panneimyat177" target="_blank" rel="noopener">github.com/panneimyat177</a></li>
+          </ul>
+        </div>
+        <form class="glass card contact-form reveal-right" id="contactForm">
+          <div class="field"><input type="text" id="name" required placeholder=" " /><label for="name">Your Name</label></div>
+          <div class="field"><input type="email" id="email" required placeholder=" " /><label for="email">Your Email</label></div>
+          <div class="field"><textarea id="message" rows="5" required placeholder=" "></textarea><label for="message">Your Message</label></div>
+          <button type="submit" class="btn primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer glass">
+    <p>© <span id="year"></span> Pan Nei Myat. Designed &amp; built with <i class="fa-solid fa-heart"></i></p>
+  </footer>
+
+  <button class="to-top glass" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
