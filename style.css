@@ -124,7 +124,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 .badge { position: absolute; display: flex; align-items: center; gap: .7rem; padding: .6rem 1rem .6rem .7rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-lg); font-size: .78rem; font-weight: 600; line-height: 1.25; animation: bob 5s ease-in-out infinite; }
 .badge i { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; color: #fff; background: var(--blue); }
 .b-data i { background: var(--pink); }
-.b-front { left: -8%; top: 22%; }
+.b-front { left: -8%; bottom: 22%; }
 .b-data { right: -8%; bottom: 14%; animation-delay: -2.5s; }
 .code-chip { position: absolute; right: 2%; top: -3%; padding: .35rem .8rem; border-radius: 10px; background: var(--text); color: var(--bg); font: 500 .75rem var(--mono); transform: rotate(6deg); animation: bob 6s ease-in-out infinite -1s; }
 @keyframes bob { 50% { transform: translateY(-10px); } }
